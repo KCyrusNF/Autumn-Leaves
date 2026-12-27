@@ -6,6 +6,8 @@ Autumn Leaves is a harmless terminal prank inspired by Cascade, the classic DOS 
 
 Written in C++, Autumn Leaves recreates this visual effect without the malicious behavior of the original virus. It is intended as a small tribute to early computer culture and the history of computing, revisiting what once posed a genuine threat as a source of entertainment and nostalgia.
 
+The project's name is derived from *Herbstlaub* (German for "autumn leaves"), a name by which the Cascade virus was known in German-speaking regions.
+
 ## General Information
 
 - **Project:** Autumn Leaves
