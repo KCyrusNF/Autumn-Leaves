@@ -37,3 +37,11 @@ Unintended behavior that may compromise system security, privacy, or data integr
 This security policy applies only to the official Autumn Leaves repository and releases published by its maintainers.
 
 Security vulnerabilities introduced by third-party modifications, forks, or derivative works should be reported to the maintainers of those versions. Vulnerabilities originating in the official implementation should be reported to the Autumn Leaves maintainers, even if discovered in a third-party version.
+
+## Malicious and Impersonating Distributions
+
+Users are advised to obtain Autumn Leaves directly from the [official repository](https://github.com/KCyrusNF/Autumn-Leaves). Exercise caution when obtaining the software from unofficial sources, particularly when downloading precompiled executables.
+
+Distributions that falsely present themselves as the official project or are suspected of containing malicious functionality should be reported to the relevant hosting platform. The official Autumn Leaves maintainers should also be notified privately through the vulnerability reporting procedure described above.
+
+Do not execute files suspected of containing malicious functionality.
