@@ -8,6 +8,18 @@ Written in C++, Autumn Leaves recreates this visual effect without the malicious
 
 The project's name is derived from *Herbstlaub* (German for "autumn leaves"), a name by which the Cascade virus was known in German-speaking regions.
 
+## Official Repository
+
+The official repository of Autumn Leaves is:
+
+https://github.com/KCyrusNF/Autumn-Leaves
+
+Users are advised to obtain the source code and official releases directly from this repository.
+
+Forks, derivative works, and independently distributed executables should not be assumed to represent the official project. Third-party distributions may contain modifications that have not been reviewed or endorsed by the official project maintainers, including potentially harmful functionality.
+
+Reports of suspected malicious or impersonating distributions should be handled in accordance with the [Security Policy](SECURITY.md).
+
 ## General Information
 
 - **Project:** Autumn Leaves
